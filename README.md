@@ -43,7 +43,7 @@ Backend:
 Bash
 
 cd backend
-# [Insert command to install backend dependencies here]
+# npm start
 Running the Application
 Start the backend server:
 
